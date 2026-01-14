@@ -1,0 +1,32 @@
+
+.title {
+  font-size: 40px;
+  font-weight: bold;
+  text-align: center;
+  padding: 20px 0;
+  margin-bottom: 40px;
+
+  color: white;
+  background: linear-gradient(90deg, #1e3c72, #2a5298);
+
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+  letter-spacing: 2px;
+}
+.name {
+  font-size: 28px;
+  font-weight: bold;
+  margin: 40px 0 20px;
+  padding-left: 15px;
+
+  color: #1e3c72;
+
+  border-left: 6px solid #1e3c72;
+  background: linear-gradient(to right, #e3ecff, #ffffff);
+
+}
+.photo {
+  width: 300px;     /* 横幅を統一 */
+  height: 200px;    /* 高さを統一 */
+  object-fit: cover; /* 画像の比率を保ったままトリミング */
+}
